@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "bookId": 2,
+    "bookTitle": "1984",
+    "author": "George Orwell",
+    "borrowedDate": "2024-01-15",
+    "returnedDate": null,
+    "status": "borrowed"
+  },
+  {
+    "id": 2,
+    "bookId": 8,
+    "bookTitle": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "borrowedDate": "2023-12-20",
+    "returnedDate": "2024-01-05",
+    "status": "returned"
+  },
+  {
+    "id": 3,
+    "bookId": 3,
+    "bookTitle": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "borrowedDate": "2023-11-15",
+    "returnedDate": "2023-12-01",
+    "status": "returned"
+  }
+]
